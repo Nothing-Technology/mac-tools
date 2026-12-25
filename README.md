@@ -12,7 +12,7 @@ Two small apps that live in the Mac menu bar.
 You need macOS 14 or later and Apple's command line tools (`xcode-select --install`).
 
 ```bash
-git clone https://github.com/harris-ryder/mac-tools.git
+git clone https://github.com/Nothing-Technology/mac-tools.git
 cd mac-tools
 ./Tidy/build.sh
 ./Scrubber/build.sh
