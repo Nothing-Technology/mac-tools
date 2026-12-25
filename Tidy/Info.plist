@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Tidy</string>
+	<key>CFBundleExecutable</key><string>Tidy</string>
+	<key>CFBundleIdentifier</key><string>local.tidy.menubar</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSDesktopFolderUsageDescription</key><string>Tidy moves loose files on your Desktop to the Trash.</string>
+	<key>NSDownloadsFolderUsageDescription</key><string>Tidy moves loose files in your Downloads folder to the Trash.</string>
+</dict>
+</plist>
