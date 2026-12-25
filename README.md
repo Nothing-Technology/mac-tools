@@ -22,7 +22,7 @@ Then drag `Tidy/Tidy.app` and `Scrubber/Scrubber.app` into Applications and open
 
 ## Tidy
 
-Click the icon and choose **Move Files to Trash…**. Tidy asks before it moves anything.
+Click the icon and choose **Move … Files to Trash…**. Tidy asks before it moves anything.
 
 - Only loose files are moved. Folders, apps, hidden files, aliases made with `ln -s` and unfinished downloads stay where they are.
 - Files go to the Trash, not straight to deletion. **Undo Last Cleanup** puts the last batch back, until you quit Tidy.
