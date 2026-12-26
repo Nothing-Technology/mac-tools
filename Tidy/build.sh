@@ -10,8 +10,9 @@ else
   app="Tidy.app"; id=local.tidy.menubar
   sources=(Sources/*.swift); flags=(-O)
 fi
-mkdir -p "$app/Contents/MacOS"
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp Info.plist "$app/Contents/Info.plist"
+cp AppIcon.icns "$app/Contents/Resources/AppIcon.icns"
 plutil -replace CFBundleIdentifier -string "$id" "$app/Contents/Info.plist"
 swiftc -swift-version 5 -target "$(uname -m)-apple-macos14.0" $flags $sources -o "$app/Contents/MacOS/Tidy"
 codesign --force --sign - "$app"

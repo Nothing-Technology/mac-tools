@@ -10,8 +10,9 @@ else
   app="Scrubber.app"; id=local.scrubber.menubar
   sources=(Sources/*.swift); flags=(-O)
 fi
-mkdir -p "$app/Contents/MacOS"
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp Info.plist "$app/Contents/Info.plist"
+cp AppIcon.icns "$app/Contents/Resources/AppIcon.icns"
 plutil -replace CFBundleIdentifier -string "$id" "$app/Contents/Info.plist"
 swiftc -swift-version 5 -target "$(uname -m)-apple-macos14.0" $flags $sources -o "$app/Contents/MacOS/Scrubber"
 # Signing with a real certificate gives every build the same identity, so macOS keeps
